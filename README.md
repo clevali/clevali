@@ -18,8 +18,6 @@ Here are some ideas to get you started:
 #### Platform&Tools&Skills
 [![](https://img.shields.io/badge/Blog-clevali.cn-black?style=flat-square&logo=bloglovin&link=https%3A%2F%2Fwww.clevali.cn%2F)](https://www.clevali.cn/)
 
-[![](https://img.shields.io/badge/iPhone-000?style=flat-square&logo=apple&logoColor=ffffff)](https://www.apple.com/iphone/)
-[![Static Badge](https://img.shields.io/badge/PS5-black?style=flat-square&logo=playstation)](https://www.playstation.com/zh-hans-hk/ps5/games/)
 
 [![](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://html.spec.whatwg.org/)
 [![](https://img.shields.io/badge/-JavaScript-f7e018?style=flat-square&logo=javascript&logoColor=white)](https://www.ecma-international.org/)
