@@ -48,7 +48,9 @@ Here are some ideas to get you started:
       <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=clevali&amp;layout=compact&amp;count_private=true" alt="Top Langs">
     </td>
     <td valign="middle">
-      <img src="assets/npm-card.svg" alt="npm Downloads" width="480" height="195">
+      <a href="https://www.npmjs.com/package/dsh-guidedog">
+        <img src="assets/npm-card.svg" alt="npm Downloads" width="480" height="195">
+      </a>
     </td>
   </tr>
 </table>
