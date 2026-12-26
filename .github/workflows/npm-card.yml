@@ -1,0 +1,41 @@
+name: Update npm download card
+
+on:
+  schedule:
+    # 每 6 小时整点触发（UTC）。GitHub 的 cron 可能有几分钟延迟。
+    - cron: '0 */6 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: npm-card
+  cancel-in-progress: true
+
+jobs:
+  update-card:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Generate npm card SVG
+        run: node scripts/generate-npm-card.mjs --name dsh-guidedog --out assets/npm-card.svg
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/npm-card.svg
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+            exit 0
+          fi
+          git commit -m "chore: update npm download card"
+          git push origin HEAD:master

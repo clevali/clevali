@@ -42,4 +42,13 @@ Here are some ideas to get you started:
 
 <br/>
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=clevali&layout=compact&count_private=true)
+<table>
+  <tr>
+    <td valign="middle">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=clevali&amp;layout=compact&amp;count_private=true" alt="Top Langs">
+    </td>
+    <td valign="middle">
+      <img src="assets/npm-card.svg" alt="npm Downloads" width="480" height="195">
+    </td>
+  </tr>
+</table>
