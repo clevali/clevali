@@ -38,22 +38,22 @@
   <text x="18" y="120" font-size="22" font-weight="700" fill="#1f2328" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Ubuntu,sans-serif">12</text>
   <text x="18" y="136" font-size="9" fill="#59636e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Ubuntu,sans-serif">total stars</text>
 
-  <text x="18" y="154" font-size="9" fill="#59636e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Ubuntu,sans-serif">62 commits · 10 PRs · 1 issue</text>
+  <text x="18" y="154" font-size="9" fill="#59636e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Ubuntu,sans-serif">62 commits · 3 PRs · 1 issue</text>
   <text x="18" y="169" font-size="8.5" fill="#0969da" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Ubuntu,sans-serif">github.com/clevali · since 2021</text>
 
   <!-- 右栏：语言分布 -->
   <text x="212" y="46" font-size="8.5" fill="#59636e" letter-spacing="1" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Ubuntu,sans-serif">TOP LANGUAGES</text>
   
   <text fill="#1f2328" x="212" y="74" font-size="9.5" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Ubuntu,sans-serif">TypeScript</text>
-  <text fill="#59636e" x="462" y="74" font-size="9.5" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Ubuntu,sans-serif">77.5%</text>
+  <text fill="#59636e" x="462" y="74" font-size="9.5" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Ubuntu,sans-serif">75.3%</text>
   <rect fill="#eaeef2" x="212" y="79" width="250" height="7" rx="3.5"/>
-  <rect fill="url(#lang0)" x="212" y="79" width="194" height="7" rx="3.5"/>
+  <rect fill="url(#lang0)" x="212" y="79" width="188" height="7" rx="3.5"/>
   <text fill="#1f2328" x="212" y="98" font-size="9.5" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Ubuntu,sans-serif">JavaScript</text>
-  <text fill="#59636e" x="462" y="98" font-size="9.5" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Ubuntu,sans-serif">17.8%</text>
+  <text fill="#59636e" x="462" y="98" font-size="9.5" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Ubuntu,sans-serif">20.1%</text>
   <rect fill="#eaeef2" x="212" y="103" width="250" height="7" rx="3.5"/>
-  <rect fill="url(#lang1)" x="212" y="103" width="45" height="7" rx="3.5"/>
+  <rect fill="url(#lang1)" x="212" y="103" width="50" height="7" rx="3.5"/>
   <text fill="#1f2328" x="212" y="122" font-size="9.5" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Ubuntu,sans-serif">CSS</text>
-  <text fill="#59636e" x="462" y="122" font-size="9.5" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Ubuntu,sans-serif">2.8%</text>
+  <text fill="#59636e" x="462" y="122" font-size="9.5" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Ubuntu,sans-serif">2.7%</text>
   <rect fill="#eaeef2" x="212" y="127" width="250" height="7" rx="3.5"/>
   <rect fill="url(#lang2)" x="212" y="127" width="7" height="7" rx="3.5"/>
   <text fill="#1f2328" x="212" y="146" font-size="9.5" font-weight="600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Ubuntu,sans-serif">HTML</text>
