@@ -45,7 +45,7 @@ Here are some ideas to get you started:
 <table>
   <tr>
     <td valign="middle">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=clevali&amp;layout=compact&amp;count_private=true" alt="Top Langs">
+      <img src="assets/github-stats-card.svg" alt="GitHub Stats" width="480" height="195">
     </td>
     <td valign="middle">
       <a href="https://www.npmjs.com/package/dsh-guidedog">
